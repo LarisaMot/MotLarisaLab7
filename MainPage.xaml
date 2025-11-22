@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MotLarisaLab7.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Image
+                Source="nuria.jpg"
+                HeightRequest="185"
+                Aspect="AspectFit"
+                SemanticProperties.Description="Nuria,pisica British" />
+
+            <Label
+                Text="💗 Buna,aceasta este pisica mea Nuria in varsta de 2 ani 💗"
+                FontSize="24"
+                HorizontalOptions="Center"
+                TextColor="HotPink"
+                />
+
+            <Label
+                Text="Bine ai venit in aplicatia mea MAUI"
+                FontSize="18"
+               HorizontalOptions="Center" 
+                />
+
+            <Button
+                x:Name="CounterBtn"
+                Text="Click me" 
+                SemanticProperties.Hint="Counts the number of times you click"
+                Clicked="OnCounterClicked"
+                HorizontalOptions="Fill" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
